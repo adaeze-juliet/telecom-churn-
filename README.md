@@ -102,19 +102,37 @@ This suggests that customers who left the company generally paid higher monthly 
 **Key Findings and Insights**
 
 The analysis revealed several factors associated with customer churn:
-Customers with short subscription periods recorded the highest churn rate.
-Monthly contract customers were more likely to leave than customers on longer-term contracts.
-Electronic check users recorded the highest churn rate among payment methods.
-Fiber Optic customers experienced higher churn than DSL customers.
-Senior citizens recorded a higher churn rate than non-senior citizens.
-Customers who churned had higher average monthly charges than those who stayed.
+
+- Customers with short subscription periods recorded the highest churn rate.
+- Monthly contract customers were more likely to leave than customers on longer-term contracts.
+- Electronic check users recorded the highest churn rate among payment methods.
+- Fiber Optic customers experienced higher churn than DSL customers.
+- Senior citizens recorded a higher churn rate than non-senior citizens.
+- Customers who churned had higher average monthly charges than those who stayed.
+  
 These findings suggest that contract type, tenure, payment method, internet service and monthly charges are important factors to consider when developing customer retention strategies.
 
 **Recommendations**
 
-Improve customer onboarding: Provide additional support to new customers, especially during their first 12 months.
-Encourage long-term contracts: Offer attractive benefits to customers who choose annual or biannual subscriptions.
-Review electronic check payments: Investigate why electronic check users have a higher churn rate.
-Improve Fiber Optic services: Review service quality, pricing and customer satisfaction.
-Support senior citizens: Provide accessible customer service and suitable subscription options.
-Review pricing: Consider affordable plans and suitable offers for customers with higher monthly charges.
+- **Improve customer onboarding:** Provide additional support to new customers, especially during their first 12 months.
+- **Encourage long-term contracts:** Offer attractive benefits to customers who choose annual or biannual subscriptions.
+- **Review electronic check payments:** Investigate why electronic check users have a higher churn rate.
+- **Improve Fiber Optic services:** Review service quality, pricing and customer satisfaction.
+- **Support senior citizens:** Provide accessible customer service and suitable subscription options.
+- **Review pricing:** Consider affordable plans and suitable offers for customers with higher monthly charges.
+
+**Analytical dashboard**
+  An analytical dashboard was created using Google Sheets to present the key findings from the customer churn analysis.
+
+The dashboard provides a visual summary of the customer base through four key performance indicators (KPIs):
+
+* Total Customers: 7,043
+* Churned Customers: 1,869
+* Churn Rate: 26.54%
+* Customers Stayed: 5,174
+
+It also includes visualizations showing customer churn by tenure, gender, contract type, payment method, internet service, and senior citizen status.
+
+The dashboard makes it easier to understand customer behaviour, identify churn patterns and communicate important findings from the analysis.
+
+![Telco Customer Dashboard](./Telco%20Customer%20Dashboard.png.png)
