@@ -136,3 +136,13 @@ It also includes visualizations showing customer churn by tenure, gender, contra
 The dashboard makes it easier to understand customer behaviour, identify churn patterns and communicate important findings from the analysis.
 
 ![Telco Customer Dashboard](./Telco%20Customer%20Dashboard.png.png)
+
+**Conclusion**
+
+This project analysed customer churn in the telecommunications industry using MySQL for data cleaning and exploratory data analysis, and Google Sheets for data visualization and dashboard creation.
+
+The analysis identified key factors associated with customer churn, including tenure, contract type, payment method, internet service, senior citizen status and monthly charges.
+
+The findings revealed that although the majority of customers remained with the company, a significant proportion discontinued their subscriptions. The insights and recommendations from this project can help the company improve customer satisfaction, strengthen customer retention strategies and reduce customer churn.
+
+This project provided practical experience in SQL, data cleaning, exploratory data analysis, data visualization and communicating business insights through a dashboard.
